@@ -1,0 +1,49 @@
+Фотографии для демо-сайта «Линия»
+Источник: Pexels (https://www.pexels.com/license/).
+Лицензия Pexels разрешает бесплатное использование фотографий; атрибуция не обязательна, но указана ниже.
+Все файлы сохранены локально в WebP и обрезаны под макет; исходные снимки не изменялись на Pexels.
+
+hero.webp
+  Автор: Huy Phan
+  Фото: Modern Living Room with Cozy Navy Sofa
+  Источник: https://www.pexels.com/photo/30386991/
+
+project-quiet-light.webp
+  Автор: Pexels User
+  Фото: Cozy Living Room with Sofa and Cushions
+  Источник: https://www.pexels.com/photo/35373121/
+
+project-forest-house.webp
+  Автор: Lisa Anna
+  Фото: Minimalist Aerial Dining Room
+  Источник: https://www.pexels.com/photo/19866414/
+
+project-open-space.webp
+  Автор: dada _design
+  Фото: A Potted Plant on Brown Wooden Table Beside White Couch
+  Источник: https://www.pexels.com/photo/12277020/
+
+project-island.webp
+  Автор: Keegan Checks
+  Фото: Interior of an Apartment
+  Источник: https://www.pexels.com/photo/10117730/
+
+project-horizon-house.webp
+  Автор: Max Vakhtbovych
+  Фото: Spacious living room with comfortable sofa and panoramic windows
+  Источник: https://www.pexels.com/photo/6758521/
+
+project-olive-kitchen.webp
+  Автор: Алан
+  Фото: Retro Kitchen Design in an Apartment
+  Источник: https://www.pexels.com/photo/21038559/
+
+before.webp
+  Автор: Valentin Ivantsov
+  Фото: Modern Interior Kitchen Under Renovation
+  Источник: https://www.pexels.com/photo/36035073/
+
+after.webp
+  Автор: Lisa Anna
+  Фото: Sofa in a Living Room
+  Источник: https://www.pexels.com/photo/19866404/
